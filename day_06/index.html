@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="#" method="post">
+        <h3>Fill in the following details</h3>
+        <fieldset width="200">
+            <legend>Students Details</legend>
+            <label for="name">Full name: <input type="text" name="name" id="name" placeholder="Enter your Full Name" required></label> <br> <br>
+            <label for="email">Email: <input type="email" name="email" id="email" placeholder="you@gmail.com" required></label> <br> <br>
+            <label for="password">Password: <input type="password" name="password" id="password" placeholder="Enter your Password"></label> <br> <br>
+            <label for="date">DOB <input type="date" name="DOB" id="date"></label> <br> <br>
+        </fieldset> <br> 
+        <fieldset>
+            <legend>Select from the required requirements</legend>  
+            <!-- Gender -->
+            <h4>Gender</h4>
+            <label for="male">Male <input type="radio" name="male" id="male"></label>
+            <label for="female">Female <input type="radio" name="female" id="female"></label>
+            <label for="other">Other <input type="radio" name="other" id="other"></label>
+            
+            <!--Course of study -->
+            <h4>Select Course Applied</h4>
+            <select name="dropdown" id="">
+                <option value="male">HTML</option>
+                <option value="female">CSS</option>
+                <option value="others">JavaScript</option>
+            </select> <br> <br>
+
+            <h4>Other interested Courses</h4>
+            <label for="Frontend Development">Frontend Development<input type="checkbox" name="Frontend Development" id="Frontend Development"></label> <br>
+            <label for="Backend Development">Backend Development<input type="checkbox" name="Backend Development" id="Backend Development"></label> <br>
+            <label for="Software Development">Software Development<input type="checkbox" name="Software Development" id="Software Development"></label> <br>
+            <label for="IOS Development">IOS Development<input type="checkbox" name="IOS Development" id="IOS Development"></label> <br>
+            <label for="Mobile Development">Mobile Development<input type="checkbox" name="Mobile Development" id="Mobile Development"></label> <br>
+        </fieldset>
+
+        <!-- message section -->
+        <h3>Drop your comment in the message box</h3>
+        <textarea name="message" id="message"></textarea> <br>
+        
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+    </form>
+    <!-- https://codepen.io/editor/daramolakenny/pen/01a27047-6886-7bf9-ab0a-1d6110c7caba -->
+</body>
+</html>
